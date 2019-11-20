@@ -42,6 +42,7 @@ Crée un nouvel épisode
 
 Options:
   -e, --easy  Active le mode facile
+  -t, --template <File path> Permet de spécifier le chemin vers un fichier .md servant de description par défaut.
   -h, --help  Afficher cette aide
 ```
 
