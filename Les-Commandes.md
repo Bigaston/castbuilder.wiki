@@ -59,5 +59,7 @@ Options:
   -p, --template-podcast <file path>  Spécifie le fichier .mustache qui servira de template pour le rendu de l'index
   -e, --template-episode <file path>  Spécifie le fichier .mustache qui servira de template pour le rendu des épisodes
   -f, --template-feed <file path>     Spécifie le fichier .xsl qui servira de template pour l'affichage du flux RSS
+  -a, --template-author <file path>        Spécifie le fichier .mustache qui servira de template pour le rendu des auteurs
+  -i, --template-author-index <file path>  Spécifie le fichier .mustache qui servira de template pour le rendu de l'index des auteurs
   -h, --help                          Afficher cette aide
 ```
